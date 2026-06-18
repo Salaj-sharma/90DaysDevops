@@ -15,4 +15,7 @@ git status
 git log
 make any changes
 git diff
+git switch
+git checkout
+git checkout -b branchname => It will create a new branch and switch to that branch
 
