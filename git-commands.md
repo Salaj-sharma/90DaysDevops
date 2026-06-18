@@ -11,8 +11,11 @@ git status
 git add filename
 git status
 git commit -m "Message" filename
-git status
-git log
-make any changes
-git diff
-
+git status => Show the status of the branch
+git log => It will show all the commit happens with the filename commit Id and commit message
+git log filename => It will show all the logs related to that file
+git diff => It will show the difference b/w last commit and current working directory
+git checkout -b branchname => It will create the branch and switch to that branch
+git branch branchname => It will just create the branch
+git switch branchname => It will switch to the branch
+git branch -d branchname => It will delete the branch
