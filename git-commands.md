@@ -19,3 +19,10 @@ git checkout -b branchname => It will create the branch and switch to that branc
 git branch branchname => It will just create the branch
 git switch branchname => It will switch to the branch
 git branch -d branchname => It will delete the branch
+ssh-keygen
+copy the public key
+past the public key in github
+check connection by ssh -T git@github.com
+git remote add origin < URL Copied>
+git push -u origin master
+
