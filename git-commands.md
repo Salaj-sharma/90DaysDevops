@@ -27,3 +27,5 @@ git remote add origin < URL Copied>
 git push -u origin branchname
 
 In this task now we are going to learn about git merge
+git stash
+git rebase
