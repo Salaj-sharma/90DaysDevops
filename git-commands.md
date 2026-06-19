@@ -24,5 +24,6 @@ copy the public key
 past the public key in github
 check connection by ssh -T git@github.com
 git remote add origin < URL Copied>
-git push -u origin master
+git push -u origin branchname
 
+In this task now we are going to learn about git merge
